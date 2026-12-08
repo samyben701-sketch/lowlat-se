@@ -1,6 +1,6 @@
 # lowlat-se
 
-![tests](https://github.com/OWNER/lowlat-se/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/samyben701-sketch/lowlat-se/actions/workflows/tests.yml/badge.svg)
 
 **What does each millisecond of latency cost in speech enhancement, in quality and in compute?**
 
