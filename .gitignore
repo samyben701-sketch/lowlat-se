@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data, checkpoints and large outputs (never in git)
+data/
+checkpoints/
+*.wav
+*.pt
+*.ckpt
+*.onnx
+
+# Local logs
+setup_log.txt
+git_log.txt
+git_init.bat
